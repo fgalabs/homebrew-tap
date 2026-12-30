@@ -1,6 +1,6 @@
 cask "mynarch" do
-  version "0.8.0"
-  sha256 "ab0519bccd2b102e0b1498a7e49ab57dd35bc94a1f001a4222387022c3c9efd3"
+  version "0.8.1"
+  sha256 "9b15cbed33f3dc335d753b6f53f4cf1884ce8b7273b17df4c851efe06e909596"
 
   url "https://download.fgalabs.com/mynarch/Mynarch-#{version}-arm64.dmg"
   name "Mynarch"
